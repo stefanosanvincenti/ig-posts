@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- LAYOUT WOW: gscai — finta schermata di Search Console con rapporto "Generative AI" (grafico illustrativo, schede Pagine/Paesi/Dispositivi) + 3 azioni. Per: misurare la visibilità nelle funzioni AI di Google. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#0C0818; --ink:#FFFFFF; --dim:#B9B3CC; --a1:#A855F7; --a2:#39E5FF; --line:#241C3A; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.glow{position:absolute;right:-250px;top:-250px;width:950px;height:950px;border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,.32),transparent 65%)}
+.glow2{position:absolute;left:-300px;bottom:-300px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(57,229,255,.14),transparent 65%)}
+.kicker{position:absolute;top:64px;left:66px;font:bold 22px 'DejaVu Sans Mono',monospace;letter-spacing:5px;color:var(--a2)}
+h1{position:absolute;top:104px;left:66px;right:66px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:78px;line-height:1.02;letter-spacing:-3px}
+h1 .o{color:var(--a1)}
+.win{position:absolute;left:66px;right:66px;top:330px;height:520px;border-radius:26px;background:#150F28;border:2px solid #34294F;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}
+.bar{height:62px;border-bottom:2px solid #2A2145;display:flex;align-items:center;gap:12px;padding:0 24px}
+.bar i{width:16px;height:16px;border-radius:50%;background:#3A2F5A;display:block}
+.bar span{margin-left:14px;font:bold 22px 'DejaVu Sans Mono',monospace;color:var(--dim)}
+.tabs{position:absolute;left:24px;top:84px;display:flex;gap:12px}
+.tabs b{font-size:22px;padding:10px 20px;border-radius:40px;background:#241C3A;color:var(--dim)}
+.tabs b.on{background:var(--a1);color:#fff}
+.chart{position:absolute;left:24px;top:150px}
+.legend{position:absolute;left:36px;top:170px;font:bold 20px 'DejaVu Sans Mono',monospace;color:var(--a2);letter-spacing:2px}
+.il{position:absolute;right:36px;bottom:20px;font:18px 'DejaVu Sans Mono',monospace;color:#8C84A8}
+.dims{position:absolute;left:66px;right:66px;top:880px;display:flex;gap:18px}
+.dims div{flex:1;border-radius:20px;background:rgba(255,255,255,.06);border:2px solid var(--line);padding:16px 12px;text-align:center;font-size:25px;font-weight:800}
+.dims small{display:block;font:18px 'DejaVu Sans Mono',monospace;color:var(--dim);margin-top:4px;font-weight:400}
+.todo{position:absolute;left:66px;right:66px;top:1000px;border-radius:26px;background:#fff;color:#141026;padding:22px 34px 12px}
+.todo h3{font:bold 20px 'DejaVu Sans Mono',monospace;letter-spacing:4px;color:#7C3AED;margin-bottom:6px}
+.row{display:flex;align-items:center;gap:18px;font-size:26px;font-weight:800;padding:10px 0;border-top:2px solid #ECE8FA;line-height:1.2}
+.row:first-of-type{border-top:0}
+.row i{flex:none;width:36px;height:36px;border-radius:11px;background:#7C3AED;color:#fff;font:900 21px/36px 'Inter',sans-serif;text-align:center;font-style:normal}
+.foot{position:absolute;left:66px;right:66px;bottom:44px;display:flex;justify-content:space-between;font:19px 'DejaVu Sans Mono',monospace;color:var(--dim)}
+.foot b{color:var(--ink)}
+</style></head><body>
+<div class="glow"></div><div class="glow2"></div>
+<div class="kicker">SEO FOR AI · MISURARE</div>
+<h1>Le AI di Google ti <span class="o">mostrano</span>? Ora lo vedi.</h1>
+<div class="win">
+  <div class="bar"><i></i><i></i><i></i><span>Search Console › Rapporto AI generativa</span></div>
+  <div class="tabs"><b class="on">AI Overviews + AI Mode</b><b>Web: testo</b><b>Web: multimodale</b></div>
+  <div class="legend">IMPRESSIONI NELLE RISPOSTE AI</div>
+  <svg class="chart" width="870" preserveAspectRatio="none" height="280" viewBox="0 0 930 280">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A855F7" stop-opacity=".55"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient></defs>
+    <g stroke="#2A2145" stroke-width="2"><path d="M0,70H930M0,140H930M0,210H930M0,270H930"/></g>
+    <path d="M0,240 C80,230 140,235 200,205 S320,190 380,160 S500,150 560,115 S700,100 760,60 S880,40 930,30 L930,270 L0,270Z" fill="url(#g)"/>
+    <path d="M0,240 C80,230 140,235 200,205 S320,190 380,160 S500,150 560,115 S700,100 760,60 S880,40 930,30" fill="none" stroke="#39E5FF" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="760" cy="60" r="12" fill="#fff" stroke="#39E5FF" stroke-width="5"/>
+  </svg>
+  <div class="il">grafico illustrativo, non dati reali</div>
+</div>
+<div class="dims"><div>Pagine<small>quali escono</small></div><div>Paesi<small>da dove</small></div><div>Dispositivi<small>mobile · desktop</small></div></div>
+<div class="todo"><h3>DA CONTROLLARE OGGI</h3>
+  <div class="row"><i>1</i>Apri Search Console e cerca il rapporto "AI generativa"</div>
+  <div class="row"><i>2</i>Guarda quali pagine compaiono di più e perché</div>
+  <div class="row"><i>3</i>Ricorda: conta solo le impressioni, non i clic</div>
+</div>
+<div class="foot"><span>Fonte: <b>Guida di Search Console, Google</b></span><b>@stefano_sanvincenti_seo</b></div>
+</body></html>
