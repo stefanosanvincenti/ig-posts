@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- LAYOUT: returns — foglio "regole" con 4 voci a spunta + freccia verso una scheda prodotto in stile risultato di ricerca con riga evidenziata.
+     Adatto a: e-commerce, fiducia, policy chiare (resi, spedizioni, pagamenti). Modifica: titolo, voci (.row), riga evidenziata (.hl). -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#EEF4FA; --ink:#0B1B2E; --dim:#4A5B70; --a1:#0057FF; --a2:#00B3A4; --line:#D3DEEA; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);font-family:'Inter','DejaVu Sans',sans-serif;color:var(--ink);position:relative}
+.kicker{position:absolute;top:70px;left:72px;font-family:'DejaVu Sans Mono',monospace;font-weight:bold;font-size:26px;letter-spacing:5px;color:var(--a1)}
+h1{position:absolute;top:122px;left:72px;right:72px;font-size:92px;line-height:1.02;font-weight:900;letter-spacing:-3px}
+h1 em{font-style:normal;color:var(--a1)}
+.sheet{position:absolute;left:72px;top:430px;width:936px;background:#fff;border-radius:28px;border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:26px 40px}
+.sheet .cap{font-family:'DejaVu Sans Mono',monospace;font-weight:bold;font-size:26px;letter-spacing:3px;color:var(--dim);padding:8px 0 14px;border-bottom:3px solid var(--line)}
+.row{display:flex;align-items:center;gap:26px;height:104px;font-size:42px;font-weight:800;border-bottom:3px solid var(--line)}
+.row:last-child{border-bottom:none}
+.row svg{flex:none}
+.arrow{position:absolute;left:470px;top:925px}
+.card{position:absolute;left:72px;top:1010px;width:936px;height:230px;background:#fff;border-radius:28px;border:3px solid var(--ink);box-shadow:10px 10px 0 var(--a1);padding:30px 40px;display:flex;gap:34px;align-items:center}
+.img{flex:none;width:170px;height:170px;border-radius:22px;background:linear-gradient(135deg,#BFD6FF,#7FA9FF);position:relative}
+.img:after{content:"";position:absolute;left:40px;top:56px;width:90px;height:62px;border-radius:12px;background:#fff;opacity:.9}
+.t1{font-size:40px;font-weight:800}
+.t2{font-size:34px;font-weight:600;color:var(--dim);margin-top:8px}
+.hl{display:inline-block;margin-top:14px;background:var(--a2);color:#fff;border-radius:14px;padding:10px 22px;font-size:36px;font-weight:800}
+.foot{position:absolute;left:72px;right:72px;bottom:44px;display:flex;justify-content:space-between;font-family:'DejaVu Sans Mono',monospace;font-size:22px;color:var(--dim)}
+</style></head><body>
+<div class="kicker">E-COMMERCE · FIDUCIA</div>
+<h1>I tuoi <em>resi</em> possono apparire su Google</h1>
+<div class="sheet">
+  <div class="cap">LA TUA PAGINA RESI</div>
+  <div class="row"><svg width="58" height="58"><circle cx="29" cy="29" r="27" fill="var(--a2)"/><path d="M16,30 L26,40 L43,19" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>Quanti giorni hai</div>
+  <div class="row"><svg width="58" height="58"><circle cx="29" cy="29" r="27" fill="var(--a2)"/><path d="M16,30 L26,40 L43,19" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>Chi paga la spedizione</div>
+  <div class="row"><svg width="58" height="58"><circle cx="29" cy="29" r="27" fill="var(--a2)"/><path d="M16,30 L26,40 L43,19" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>Come ricevi il rimborso</div>
+</div>
+<svg class="arrow" width="140" height="100" viewBox="0 0 140 100"><path d="M70,0 L70,62" stroke="var(--a1)" stroke-width="14" stroke-linecap="round"/><path d="M30,40 L70,86 L110,40" fill="none" stroke="var(--a1)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="card">
+  <div class="img"></div>
+  <div><div class="t1">Scarpe da corsa · € 89</div><div class="t2">esempio di scheda in ricerca</div><div class="hl">Resi: 30 giorni</div></div>
+</div>
+<div class="foot"><span>Fonte: Google Search Central (resi)</span><b>@stefano_sanvincenti_seo</b></div>
+</body></html>

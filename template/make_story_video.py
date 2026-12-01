@@ -7,6 +7,7 @@ MOOD:
   positivo  -> SEO/GEO/crescita: accordi maggiori luminosi, arpeggio delicato, ritmo morbido
   tech      -> siti web/e-commerce/tecnico: synth caldo, pulsazione regolare, campanelli leggeri
   energia   -> risultati, marketing, ADV: ritmo pop carico ma a volume basso, 112 bpm
+  dic_lofi / dic_ambient / dic_pianoforte / dic_synthsoft / dic_chill -> MOOD DI DICEMBRE (da usare al posto di quelli di novembre; vedi README)
   racconto  -> notizie e spiegazioni (es. disservizi): piano elettrico morbido, basso caldo, shaker leggero
 """
 import subprocess
@@ -126,7 +127,96 @@ def mood_energia():
     return o
 
 
-MOODS = {"tensione": mood_tensione, "positivo": mood_positivo, "tech": mood_tech, "racconto": mood_racconto, "energia": mood_energia}
+# ---- MOOD DI DICEMBRE (prefisso dic_): timbri, tonalita e ritmi diversi da quelli di novembre ----
+def _pluck(f, b, dur=1.2, tau=0.35, amp=0.05, harm=4):
+    return amp * sum(np.sin(2 * np.pi * f * k * (t - b)) / k ** 1.8 for k in range(1, harm + 1)) * burst(b, dur, tau, 0.004)
+
+
+def mood_dic_lofi():
+    """lo-fi morbido: accordi maj7 con swing, basso rotondo, cassa leggera, fruscio da vinile, 72 bpm"""
+    o = np.zeros_like(t)
+    beat = 60 / 72
+    chords = [(146.83, 185.0, 220.0, 277.18), (123.47, 155.56, 185.0, 220.0), (130.81, 164.81, 196.0, 246.94), (110.0, 138.59, 164.81, 207.65)]
+    rng = np.random.default_rng(11)
+    noise = rng.standard_normal(len(t))
+    for i in range(int(T / (beat * 2)) + 1):
+        b = i * beat * 2
+        for j, f in enumerate(chords[i % 4]):
+            o += _pluck(f, b + 0.02 * j, beat * 2, 0.8, 0.05, 3)
+        o += 0.13 * np.sin(2 * np.pi * chords[i % 4][0] / 2 * (t - b)) * burst(b, beat * 1.6, 0.5, 0.01)
+    for k in range(int(T / beat) + 1):
+        b = k * beat + (0.08 if k % 2 else 0)
+        o += 0.12 * np.sin(2 * np.pi * 50 * (t - b)) * burst(b, 0.3, 0.09, 0.004) * (1 if k % 2 == 0 else 0.0)
+        o += 0.010 * noise * burst(b + beat / 2, 0.05, 0.015, 0.001)
+    o += 0.004 * noise
+    return o
+
+
+def mood_dic_ambient():
+    """ambient: pad lenti che si aprono, nessun ritmo, qualche nota di cristallo, molto calmo"""
+    o = np.zeros_like(t)
+    o += 0.08 * pad((130.81, 196.0, 293.66, 392.0), 0.002) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.12 * t))
+    o += 0.05 * pad((164.81, 246.94, 329.63), 0.003) * np.clip((t - 4) / 4, 0, 1) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.18 * t + 1))
+    for b, f in [(1.0, 1174.7), (3.5, 987.77), (6.0, 1318.5), (8.5, 783.99), (10.0, 1174.7)]:
+        o += 0.05 * np.sin(2 * np.pi * f * (t - b)) * burst(b, 2.5, 0.9, 0.02)
+    return o
+
+
+def mood_dic_pianoforte():
+    """pianoforte in 3/4 (valzer lento), arpeggi in Do maggiore/La minore, nessuna percussione, 66 bpm"""
+    o = np.zeros_like(t)
+    beat = 60 / 66
+    bass = [130.81, 110.0, 174.61, 196.0]
+    arp = [(261.63, 329.63, 392.0), (220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (196.0, 246.94, 293.66)]
+    for m in range(int(T / (beat * 3)) + 1):
+        b = m * beat * 3
+        o += _pluck(bass[m % 4] / 2, b, beat * 3, 0.9, 0.12, 3)
+        for k, f in enumerate(arp[m % 4]):
+            o += _pluck(f * 2, b + beat * (k + 1) * 0.95 - beat * 0.7 * (k == 0), beat * 2, 0.6, 0.06, 5)
+    return o
+
+
+def mood_dic_synthsoft():
+    """synth soft anni 80: pad caldo in Fa minore, arpeggio morbido in crome, pulsazione bassa, 96 bpm"""
+    o = np.zeros_like(t)
+    beat = 60 / 96
+    chords = [(174.61, 207.65, 261.63), (138.59, 174.61, 207.65), (155.56, 196.0, 233.08), (130.81, 164.81, 196.0)]
+    for i in range(int(T / (beat * 4)) + 1):
+        b = i * beat * 4
+        ch = chords[i % 4]
+        w = np.clip((t - b) / 0.5, 0, 1) * np.clip((b + beat * 4.3 - t) / 0.5, 0, 1)
+        o += 0.05 * pad(ch, 0.004) * w
+        for k in range(8):
+            f = ch[[0, 1, 2, 1][k % 4]] * 2
+            o += _pluck(f, b + k * beat / 2, 0.5, 0.14, 0.035, 3)
+        o += 0.10 * np.sin(2 * np.pi * ch[0] / 2 * (t - b)) * burst(b, beat * 3.5, 1.1, 0.02)
+    return o
+
+
+def mood_dic_chill():
+    """chill/bossa: accordi di chitarra pizzicati sul levare, basso camminante, shaker leggero, 90 bpm"""
+    o = np.zeros_like(t)
+    beat = 60 / 90
+    rng = np.random.default_rng(5)
+    noise = rng.standard_normal(len(t))
+    chords = [(196.0, 246.94, 293.66, 369.99), (220.0, 277.18, 329.63, 392.0), (146.83, 185.0, 220.0, 261.63), (164.81, 207.65, 246.94, 293.66)]
+    bass = [98.0, 110.0, 73.42, 82.41]
+    for m in range(int(T / (beat * 4)) + 1):
+        b = m * beat * 4
+        ch = chords[m % 4]
+        for pos in (0.0, 1.5, 2.5, 3.5):
+            for j, f in enumerate(ch):
+                o += _pluck(f, b + beat * pos + 0.012 * j, 0.7, 0.18, 0.03, 4)
+        for pos, mult in ((0.0, 1.0), (2.0, 1.5)):
+            o += 0.12 * np.sin(2 * np.pi * bass[m % 4] * mult * (t - b - beat * pos)) * burst(b + beat * pos, beat * 1.6, 0.4, 0.01)
+    for k, b in enumerate(np.arange(0, T - 0.2, beat / 2)):
+        o += (0.016 if k % 2 else 0.008) * noise * burst(b, 0.06, 0.02, 0.002)
+    return o
+
+
+MOODS = {"tensione": mood_tensione, "positivo": mood_positivo, "tech": mood_tech, "racconto": mood_racconto, "energia": mood_energia,
+         "dic_lofi": mood_dic_lofi, "dic_ambient": mood_dic_ambient, "dic_pianoforte": mood_dic_pianoforte,
+         "dic_synthsoft": mood_dic_synthsoft, "dic_chill": mood_dic_chill}
 
 
 def main() -> None:

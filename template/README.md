@@ -40,6 +40,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **otattack.html** ★ | termometro gigante, "cosa è successo", catena internet → pannello esposto → impianto, misure | attacchi a impianti OT/IoT (frigoriferi, HVAC, PLC) |
 | **valuecurve.html** ★ | metafora forte + grafico a curve (es. pubblicità vs SEO vs SEO+GEO) + 3 schede valore | valore di SEO/GEO, confronti nel tempo (grafico sempre dichiarato illustrativo) |
 | **weekwall.html** ★ | muro di notizie: titolo forte + 4 schede incidente + banner | riepiloghi settimanali di attacchi/notizie |
+| **returns.html** | foglio regole con spunte + freccia verso scheda prodotto in stile ricerca con riga evidenziata | e-commerce, fiducia, policy chiare (resi, spedizioni, pagamenti) |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
@@ -95,20 +96,25 @@ Lavora su una copia del layout (es. /tmp/oggi.html), non modificare l'originale 
 render.py stampa AVVISO se un testo esce dalla pagina: correggi e rirenderizza. Poi controlla
 SEMPRE l'immagine con Read: niente sovrapposizioni, frecce che puntano giuste, testi leggibili.
 
-## Linea editoriale (novembre 2026)
-Un post + una story ogni giorno fino al 30 novembre. Mix dei temi (guarda posts/log.csv per bilanciare):
-- circa 50%: BASI DELLA SEO, fondamentali e GEO (SEO for AI). Obiettivo: far capire il valore enorme di SEO e GEO
-  per un'attività (clienti che ti cercano già, traffico che non paghi a clic, valore che si accumula nel tempo,
-  essere citati dalle AI). Temi esempio: cos'è la SEO in parole semplici, intento di ricerca, parole chiave,
-  title e meta description, SEO locale e Google Business Profile, velocità e Core Web Vitals, link interni,
-  contenuti utili, E-E-A-T, dati strutturati, GEO e AI Overviews, come le AI scelgono le fonti, misurare con Search Console.
-- circa 25%: SITI WEB ed E-COMMERCE, le basi: cosa deve avere un sito che vende, struttura delle pagine prodotto,
-  checkout senza attriti, mobile first, HTTPS e fiducia, recensioni, schede prodotto SEO, errori comuni.
-- circa 25%: CYBERSECURITY e NIS2: notizie verificate e difese pratiche.
-- Caption UTILI: ogni caption deve lasciare almeno 2-3 cose concrete da fare o controllare, in italiano naturale.
-- Grafiche belle e d'impatto: layout ★, metafore visive forti, schemi veri. Mai due giorni di fila con stesso layout o palette.
+## Linea editoriale (da dicembre 2026)
+Un post + una story ogni giorno. Quattro filoni in rotazione equilibrata, circa un quarto ciascuno, mai lo stesso filone due giorni di fila:
+- SEO (fondamentali e tecnica);
+- GEO / SEO for AI (farsi trovare e citare da ChatGPT, Gemini, AI Overviews, Perplexity);
+- E-COMMERCE (schede prodotto, conversioni, SEO per shop, fiducia e pagamenti);
+- CYBERSECURITY e NIS2 (notizie verificate, adempimenti, difese pratiche).
+Far capire il valore concreto di questi temi per un'attività. Per SEO, GEO ed e-commerce basta spiegare un fondamentale, ma corretto e verificato con fonte (Google Search Central ecc.). Per cyber/NIS2 serve una notizia o un adempimento recente e verificato (ACN, CSIRT Italia, CERT-AGID, testate affidabili).
+- Caption UTILI: almeno 2-3 azioni concrete da fare o controllare, italiano naturale, sotto i 2.000 caratteri hashtag inclusi.
+- GRAFICA TOP E CHIARISSIMA: un solo messaggio per grafica, titolo grande e corto, gerarchia evidente, pochi testi, corpo minimo ~32px sul 1080, contrasto alto, molto spazio vuoto, schemi semplici. Se non si capisce in 3 secondi, va rifatta.
 
 ## Story con audio
+**Da dicembre 2026 si usano SOLO i mood `dic_*`** (le tracce di novembre non vanno piu' usate cosi' come sono). Mai lo stesso mood nelle ultime 3 stories (indicalo nella colonna layout_story del log):
+- `dic_lofi`: lo-fi morbido, accordi maj7 con swing, fruscio da vinile, 72 bpm;
+- `dic_ambient`: pad lenti e note di cristallo, nessun ritmo;
+- `dic_pianoforte`: pianoforte in 3/4, arpeggi lenti, 66 bpm;
+- `dic_synthsoft`: synth soft anni 80 in Fa minore, arpeggio morbido, 96 bpm;
+- `dic_chill`: chitarra bossa pizzicata, basso, shaker leggero, 90 bpm.
+Indicazione: cyber/NIS2 -> dic_ambient o dic_pianoforte (tono serio ma calmo); SEO/GEO -> dic_lofi, dic_synthsoft; e-commerce -> dic_chill, dic_lofi.
+Mood di novembre (storico):
 Ogni story esce come VIDEO con musica a tema a volume basso: prima crea il JPG della story, poi
 `python3 template/make_story_video.py posts/AAAA-MM-GG-story.jpg posts/AAAA-MM-GG-story.mp4 MOOD`
 MOOD: `positivo` per SEO/GEO, `tech` per siti web ed e-commerce, `tensione` per cybersecurity, `racconto` (piano elettrico morbido) per notizie e spiegazioni di fatti, `energia` (ritmo pop, 112 bpm) per risultati, marketing e ADV. Mai sirene o suoni forti.
