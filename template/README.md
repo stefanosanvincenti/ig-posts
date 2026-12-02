@@ -41,6 +41,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **valuecurve.html** ★ | metafora forte + grafico a curve (es. pubblicità vs SEO vs SEO+GEO) + 3 schede valore | valore di SEO/GEO, confronti nel tempo (grafico sempre dichiarato illustrativo) |
 | **weekwall.html** ★ | muro di notizie: titolo forte + 4 schede incidente + banner | riepiloghi settimanali di attacchi/notizie |
 | **returns.html** | foglio regole con spunte + freccia verso scheda prodotto in stile ricerca con riga evidenziata | e-commerce, fiducia, policy chiare (resi, spedizioni, pagamenti) |
+| **dots.html** | percentuale gigante "X su 10" + 10 pallini colorati + legenda + fonte | dati verificati in proporzione (es. infostealer 6 su 10) |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
