@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- LAYOUT: canonical — piu' indirizzi doppi che confluiscono con linee in un unico indirizzo ufficiale + riga di codice.
+     Adatto a: URL duplicati, canonical, consolidamento (piu' versioni -> una sola). -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#F4EFE6; --ink:#16130F; --dim:#5E574C; --a1:#1E6BFF; --a2:#E4572E; --line:#DCD3C3; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);font-family:'Inter','DejaVu Sans',sans-serif;color:var(--ink);position:relative}
+.kicker{position:absolute;top:66px;left:72px;font-family:'DejaVu Sans Mono',monospace;font-weight:bold;font-size:30px;letter-spacing:5px;color:var(--a1)}
+h1{position:absolute;top:128px;left:72px;right:60px;font-family:'Inter Display','Inter',sans-serif;font-size:112px;line-height:1;font-weight:900;letter-spacing:-5px}
+h1 em{font-style:normal;color:var(--a2)}
+.url{position:absolute;left:72px;width:936px;height:86px;border-radius:20px;background:#fff;border:3px dashed var(--a2);display:flex;align-items:center;padding:0 32px;font:bold 36px 'DejaVu Sans Mono',monospace;letter-spacing:-1px}
+.url b{color:var(--a2)}
+svg.lines{position:absolute;left:0;top:798px}
+.main{position:absolute;left:72px;top:928px;width:936px;height:178px;border-radius:28px;background:var(--a1);color:#fff;padding:30px 42px;box-shadow:12px 12px 0 var(--ink)}
+.main .l{font-size:34px;font-weight:800;letter-spacing:3px;opacity:.95}
+.main .u{font:bold 48px 'DejaVu Sans Mono',monospace;margin-top:22px;letter-spacing:-1px}
+.code{position:absolute;left:72px;top:1134px;width:936px;height:132px;line-height:1.35;text-align:center;border-radius:20px;background:var(--ink);color:#fff;display:block;padding-top:20px;font:bold 34px 'DejaVu Sans Mono',monospace;letter-spacing:-.5px}
+.code b{color:#FFB38F;white-space:pre}
+.foot{position:absolute;left:72px;right:72px;bottom:42px;display:flex;justify-content:space-between;font-family:'DejaVu Sans Mono',monospace;font-size:22px;color:var(--dim)}
+</style></head><body>
+<div class="kicker">SEO · FONDAMENTALI</div>
+<h1>1 pagina,<br><em>4 indirizzi.</em><br>Quale vale?</h1>
+<div class="url" style="top:492px"><b>http</b>://esempio.it/scarpe</div>
+<div class="url" style="top:592px">https://<b>www.</b>esempio.it/scarpe</div>
+<div class="url" style="top:692px">https://esempio.it/scarpe<b>?utm=mail</b></div>
+<div class="url" style="top:792px">https://esempio.it/scarpe<b>?ordina=a-z</b></div>
+<svg class="lines" style="top:884px" width="1080" height="44" viewBox="0 0 1080 44"><path d="M540,0 L540,24" stroke="var(--ink)" stroke-width="12" stroke-linecap="round"/><path d="M512,14 L540,40 L568,14" fill="none" stroke="var(--ink)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="main"><div class="l">✓ INDICA QUELLO UFFICIALE</div><div class="u">https://esempio.it/scarpe</div></div>
+<div class="code"><b>&lt;link rel="canonical" </b><br>href="https://esempio.it/scarpe"&gt;</div>
+<div class="foot"><span>Fonte: Google Search Central</span><b>@stefano_sanvincenti_seo</b></div>
+</body></html>

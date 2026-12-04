@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- LAYOUT STORY: story-newpost-focus — collegata al post di oggi: fascia colorata con badge NUOVO POST e titolo, anteprima grande dritta (--img) con angoli di messa a fuoco, CTA con freccia verso il profilo. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1920">
+<style>
+:root{ --bg:#F4EFE6; --ink:#16130F; --dim:#5E574C; --a1:#1E6BFF; --a2:#E4572E; --line:#DCD3C3; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.top{position:absolute;left:0;top:0;width:1080px;height:800px;background:var(--a1)}
+.badge{position:absolute;left:80px;top:268px;background:#fff;color:var(--a1);font:bold 42px 'DejaVu Sans Mono',monospace;letter-spacing:5px;padding:18px 36px;border-radius:60px}
+.hook{position:absolute;top:388px;left:80px;right:60px;color:#fff;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:90px;line-height:1.04;letter-spacing:-4px}
+.hook span{color:#FFD23F}
+.frame{position:absolute;left:240px;top:722px;width:600px}
+.frame img{width:100%;display:block;border-radius:18px;border:8px solid #fff;box-shadow:0 36px 80px rgba(22,19,15,.32)}
+.c{position:absolute;width:76px;height:76px;border:12px solid var(--a2)}
+.c1{left:176px;top:828px;border-right:0;border-bottom:0}.c2{right:176px;top:828px;border-left:0;border-bottom:0}
+.c3{left:176px;top:1400px;border-right:0;border-top:0}.c4{right:176px;top:1400px;border-left:0;border-top:0}
+.cta{position:absolute;left:70px;right:70px;top:1494px;height:126px;display:flex;align-items:center;justify-content:center;gap:22px;background:var(--ink);color:#fff;border-radius:28px;font-size:38px;font-weight:800;line-height:1.3}
+.cta b{color:#8FD0FF}
+.cta i{font-style:normal;font-size:64px;color:#FFD23F;line-height:1}
+</style></head><body>
+<div class="top"></div>
+<div class="badge">NUOVO POST</div>
+<div class="hook">1 pagina, 4 indirizzi.<br><span>Quale vale?</span></div>
+<div class="frame"><img src="{{POST_IMG}}"></div>
+<div class="c c1"></div><div class="c c2"></div><div class="c c3"></div><div class="c c4"></div>
+<div class="cta"><i>↑</i><span>Tocca il nome in alto e apri l'ultimo post<br><b>@stefano_sanvincenti_seo</b></span></div>
+</body></html>
