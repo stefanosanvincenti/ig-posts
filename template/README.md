@@ -45,6 +45,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **switches.html** | due interruttori a confronto + mini robots.txt di esempio | GEO, SEO tecnica, impostazioni da attivare/scegliere |
 | **canonical.html** | 4 indirizzi doppi → un indirizzo ufficiale + riga di codice | URL duplicati, canonical, consolidamento |
 | **delivery.html** | titolo gigante + finta scheda con 3 risposte sulla consegna + dato con fonte | e-commerce, consegne e scadenze di ordine |
+| **callscreen.html** ★ | finto telefono con chiamata in arrivo "dalla banca" + 3 segnali + 3 passi "cosa fare" | vishing, spoofing, truffe telefoniche |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
