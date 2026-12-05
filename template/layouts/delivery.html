@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- LAYOUT: delivery — titolo gigante + finta scheda prodotto con 3 risposte sulla consegna + un dato con fonte. E-commerce: consegne, scadenze di ordine, costi chiari. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#08170F; --ink:#FFFFFF; --dim:#AFC7B8; --a1:#FFB020; --a2:#4ADE9C; --line:#1F3B2D; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.kicker{position:absolute;top:62px;left:72px;font:bold 30px 'DejaVu Sans Mono',monospace;letter-spacing:5px;color:var(--a2)}
+h1{position:absolute;top:116px;left:68px;right:60px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:114px;line-height:.98;letter-spacing:-5px}
+h1 span{color:var(--a1);display:block}
+.sub{position:absolute;top:360px;left:72px;font-size:40px;font-weight:600;color:var(--dim)}
+.card{position:absolute;left:72px;right:72px;top:450px;height:640px;background:#fff;color:#0B1B12;border-radius:36px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.tag{position:absolute;left:44px;top:32px;font:bold 26px 'DejaVu Sans Mono',monospace;letter-spacing:3px;color:#6A7C70}
+.row{position:absolute;left:44px;right:44px;height:170px;border-radius:24px;background:#F1F6F2}
+.row svg{position:absolute;left:26px;top:37px}
+.row small{position:absolute;left:156px;top:29px;font-size:32px;font-weight:700;color:#4F6356}
+.row b{position:absolute;left:156px;top:80px;font-size:52px;font-weight:900;letter-spacing:-1.5px;white-space:nowrap}
+.r1{top:84px;background:#FFF1D2;border:4px solid var(--a1)} .r2{top:266px} .r3{top:448px}
+.stat{position:absolute;left:72px;right:72px;top:1124px;height:130px}
+.stat .n{position:absolute;left:0;top:0;font:900 108px/1.1 'Inter Display','Inter',sans-serif;color:var(--a1);letter-spacing:-4px}
+.stat p{position:absolute;left:250px;top:18px;right:0;font-size:34px;font-weight:700;line-height:1.3}
+.foot{position:absolute;left:72px;right:72px;bottom:46px;display:flex;justify-content:space-between;font:22px 'DejaVu Sans Mono',monospace;color:var(--dim)}
+.foot b{color:var(--a2)}
+</style></head><body>
+<div class="kicker">E-COMMERCE · SOTTO LE FESTE</div>
+<h1>Arriva per<span>Natale?</span></h1>
+<div class="sub">Rispondi prima che il cliente lo chieda.</div>
+<div class="card">
+ <div class="tag">SULLA SCHEDA PRODOTTO (ESEMPIO)</div>
+ <div class="row r1">
+  <svg width="96" height="96" viewBox="0 0 96 96" fill="none" stroke="#0B1B12" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="48" cy="48" r="38"/><path d="M48 26v23l16 10"/></svg>
+  <small>Ordina entro</small><b>giovedì 17 dicembre</b></div>
+ <div class="row r2">
+  <svg width="96" height="96" viewBox="0 0 96 96" fill="none" stroke="#0E8A5A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 26h48v42H8zM56 40h18l14 15v13H56"/><circle cx="25" cy="71" r="8" fill="#F1F6F2"/><circle cx="71" cy="71" r="8" fill="#F1F6F2"/></svg>
+  <small>Consegna prevista</small><b>entro mercoledì 23</b></div>
+ <div class="row r3">
+  <svg width="96" height="96" viewBox="0 0 96 96" fill="none" stroke="#0E8A5A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="48" cy="48" r="38"/><path d="M62 32c-15-11-31 0-31 16s16 27 31 16M23 43h27M23 55h24"/></svg>
+  <small>Spedizione</small><b>6,90 € · gratis da 59 €</b></div>
+</div>
+<div class="stat"><div class="n">20%</div><p>di chi lascia il checkout indica<br>la consegna troppo lenta*</p></div>
+<div class="foot"><span>*Baymard, USA, esclusi i "solo curiosi"</span><b>@stefano_sanvincenti_seo</b></div>
+</body></html>

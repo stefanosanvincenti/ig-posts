@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- LAYOUT STORY: story-newpost-countdown — conto alla rovescia (bollino con giorni) + titolo del post + anteprima (--img) + CTA verso il profilo. Sfondo colorato. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1920">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:#FFD23F;color:#121212;font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.badge{position:absolute;left:80px;top:262px;background:#121212;color:#FFD23F;font:bold 40px 'DejaVu Sans Mono',monospace;letter-spacing:5px;padding:16px 34px;border-radius:60px}
+.days{position:absolute;right:70px;top:256px;width:240px;height:240px;border-radius:50%;background:#C8232C;color:#fff;transform:rotate(8deg);text-align:center}
+.days b{display:block;font:900 108px/1 'Inter Display','Inter',sans-serif;margin-top:34px}
+.days i{display:block;font-style:normal;font-size:30px;font-weight:800;line-height:1.1}
+.hook{position:absolute;top:376px;left:80px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:90px;line-height:1.02;letter-spacing:-4px}
+.hook span{display:block}
+.sub{position:absolute;top:578px;left:80px;font-size:38px;font-weight:700}
+.frame{position:absolute;left:220px;top:660px;width:640px;transform:rotate(-2deg)}
+.frame img{width:100%;display:block;border-radius:22px;border:8px solid #fff;box-shadow:0 36px 80px rgba(0,0,0,.35)}
+.up{position:absolute;right:60px;top:1330px;width:130px;height:130px;border-radius:50%;background:#121212;color:#FFD23F;font:900 86px/124px 'Inter',sans-serif;text-align:center}
+.cta{position:absolute;left:80px;right:80px;top:1502px;height:118px;background:#121212;color:#fff;border-radius:30px;padding:16px 30px;font-size:34px;font-weight:800;line-height:1.25;text-align:center}
+.cta b{color:#FFD23F}
+</style></head><body>
+<div class="badge">NUOVO POST</div>
+<div class="days"><b>20</b><i>giorni a<br>Natale</i></div>
+<div class="hook">Arriva per<span>Natale?</span></div>
+<div class="sub">Il tuo shop risponde subito?</div>
+<div class="frame"><img src="{{POST_IMG}}"></div>
+<div class="up">↑</div>
+<div class="cta">Tocca il nome in alto e apri l'ultimo post<br>👉 <b>@stefano_sanvincenti_seo</b></div>
+</body></html>

@@ -44,6 +44,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **dots.html** | percentuale gigante "X su 10" + 10 pallini colorati + legenda + fonte | dati verificati in proporzione (es. infostealer 6 su 10) |
 | **switches.html** | due interruttori a confronto + mini robots.txt di esempio | GEO, SEO tecnica, impostazioni da attivare/scegliere |
 | **canonical.html** | 4 indirizzi doppi → un indirizzo ufficiale + riga di codice | URL duplicati, canonical, consolidamento |
+| **delivery.html** | titolo gigante + finta scheda con 3 risposte sulla consegna + dato con fonte | e-commerce, consegne e scadenze di ordine |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
@@ -65,6 +66,7 @@ come layout "lista" ai fini della rotazione.
 | **story-statement.html** ★ | frase manifesto con parola barrata e sostituita + 3 ritorni | messaggi di posizionamento |
 | **story-terminal.html** ★ | console a tutto schermo che "digita" la domanda (temi tecnici) |
 **REGOLA COLLEGAMENTO AL POST (obbligatoria ogni giorno)**: la story rimanda in modo inequivocabile al post di OGGI (le API non permettono sticker link né condivisione automatica). Deve avere sempre: (a) anteprima reale del post grande (almeno metà larghezza, `--img`); (b) badge "NUOVO POST" e lo stesso titolo/gancio del post; (c) CTA esplicita ("Lo trovi ora nel profilo 👉 @stefano_sanvincenti_seo", "Tocca il nome in alto e apri l'ultimo post") con freccia verso l'alto; (d) nessun contenuto diverso dal tema del post. Layout pronto: `story-newpost.html`; anche story-peek/story-question vanno bene se rispettano a-d.
+`story-newpost-countdown.html`: sfondo giallo, bollino conto alla rovescia, titolo, anteprima, CTA.
 `story-newpost-focus.html`: fascia colorata con titolo + anteprima dritta con angoli di messa a fuoco + CTA.
 Zona sicura story: niente testo nei primi 250px e negli ultimi 300px.
 
