@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- LAYOUT: waittime — titolo gigante + linea verticale del tempo a 3 tappe (ore, settimane, mesi) con la tappa centrale evidenziata + frase d'azione e fonte.
+     Adatto a: tempi di attesa, "quanto ci vuole", fasi con una tappa da mettere in risalto. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#EEF4FA; --ink:#0B1B2E; --dim:#4A5B70; --a1:#0057FF; --a2:#00B3A4; --line:#D3DEEA; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.kicker{position:absolute;top:70px;left:72px;font-family:'DejaVu Sans Mono',monospace;font-weight:bold;font-size:32px;letter-spacing:5px;color:var(--a1)}
+h1{position:absolute;top:132px;left:68px;right:60px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:122px;line-height:.98;letter-spacing:-5px}
+h1 span{color:var(--a1)}
+.rail{position:absolute;left:122px;top:490px;width:14px;height:560px;border-radius:7px;background:linear-gradient(180deg,var(--a2),var(--a1) 50%,var(--ink))}
+.dot{position:absolute;left:129px;border-radius:50%;background:var(--bg);transform:translate(-50%,-50%)}
+.d1{top:500px;width:52px;height:52px;border:12px solid var(--a2)}
+.d2{top:735px;width:90px;height:90px;border:22px solid var(--a1);box-shadow:0 0 0 18px rgba(0,87,255,.16)}
+.d3{top:1004px;width:52px;height:52px;border:12px solid var(--ink)}
+.row{position:absolute;left:214px;right:72px}
+.row b{display:block;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:74px;line-height:1;letter-spacing:-2px}
+.row i{display:block;font-style:normal;font-size:36px;color:var(--dim);line-height:1.25;margin-top:12px}
+.r1{top:462px}.r1 b{color:#007F74}
+.r3{top:966px}
+.hl{position:absolute;left:204px;right:56px;top:620px;height:262px;background:var(--a1);border-radius:34px;padding:34px 40px;color:#fff;box-shadow:0 24px 50px rgba(0,87,255,.28)}
+.hl b{display:block;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:78px;line-height:1;letter-spacing:-2.5px;white-space:nowrap}
+.hl i{display:block;font-style:normal;font-size:40px;line-height:1.25;margin-top:20px;font-weight:600}
+.claim{position:absolute;left:72px;right:72px;top:1150px;font-size:50px;font-weight:800;letter-spacing:-1px}
+.claim span{color:var(--a1)}
+.foot{position:absolute;left:72px;right:72px;bottom:56px;display:flex;justify-content:space-between;font-family:'DejaVu Sans Mono',monospace;font-size:24px;color:var(--dim)}
+.foot b{color:var(--a1)}
+</style></head><body>
+<div class="kicker">SEO · LE BASI</div>
+<h1>Quanto ci<br>mette <span>la SEO?</span></h1>
+<div class="rail"></div>
+<div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div>
+<div class="row r1"><b>Poche ore</b><i>per alcune modifiche</i></div>
+<div class="hl"><b>Qualche settimana</b><i>è l'attesa che Google suggerisce prima di giudicare</i></div>
+<div class="row r3"><b>Diversi mesi</b><i>per altre modifiche</i></div>
+<div class="claim">Cambia, annota, <span>poi misura.</span></div>
+<div class="foot"><span>Fonte: Google, SEO Starter Guide</span><b>@stefano_sanvincenti_seo</b></div>
+</body></html>
