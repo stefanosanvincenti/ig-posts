@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- LAYOUT STORY: story-newpost-bag — collegata al post di oggi: sfondo pieno colorato, badge NUOVO POST, titolo, anteprima (--img) appesa dentro una grande sagoma di borsa della spesa, CTA con freccia verso il profilo. Adatta a e-commerce. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1920">
+<style>
+:root{ --bg:#FF8A5B; --ink:#062C30; --card:#FFF4EE; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.badge{position:absolute;left:80px;top:262px;background:var(--ink);color:#fff;font:bold 40px 'DejaVu Sans Mono',monospace;letter-spacing:5px;padding:16px 34px;border-radius:60px}
+.hook{position:absolute;top:364px;left:76px;right:50px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:94px;line-height:1.02;letter-spacing:-4px}
+.hook span{color:#fff}
+.handle{position:absolute;left:390px;top:596px;width:300px;height:220px;border:26px solid var(--ink);border-radius:150px 150px 0 0;border-bottom:0}
+.bag{position:absolute;left:150px;top:690px;width:780px;height:750px;background:var(--card);border-radius:36px 36px 64px 64px;box-shadow:0 36px 80px rgba(6,44,48,.28)}
+.frame{position:absolute;left:260px;top:718px;width:560px}
+.frame img{width:100%;display:block;border-radius:22px;box-shadow:0 18px 44px rgba(6,44,48,.35)}
+.cta{position:absolute;left:70px;right:70px;top:1480px;height:140px;display:flex;align-items:center;justify-content:center;gap:24px;background:var(--ink);color:#fff;border-radius:30px;font-size:38px;font-weight:800;line-height:1.35}
+.cta b{color:#7CF2E2}
+.cta i{font-style:normal;font-size:70px;color:#FF8A5B;line-height:1}
+</style></head><body>
+<div class="badge">NUOVO POST</div>
+<div class="hook">Fallo comprare<br><span>senza account.</span></div>
+<div class="handle"></div>
+<div class="bag"></div>
+<div class="frame"><img src="{{POST_IMG}}"></div>
+<div class="cta"><i>↑</i><span>Tocca il nome in alto e apri l'ultimo post<br><b>@stefano_sanvincenti_seo</b></span></div>
+</body></html>

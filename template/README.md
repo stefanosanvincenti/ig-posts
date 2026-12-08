@@ -47,6 +47,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **delivery.html** | titolo gigante + finta scheda con 3 risposte sulla consegna + dato con fonte | e-commerce, consegne e scadenze di ordine |
 | **callscreen.html** ★ | finto telefono con chiamata in arrivo "dalla banca" + 3 segnali + 3 passi "cosa fare" | vishing, spoofing, truffe telefoniche |
 | **waittime.html** | titolo gigante + linea del tempo verticale a 3 tappe (ore, settimane, mesi) con la centrale evidenziata + fonte | tempi di attesa, "quanto ci vuole", fasi |
+| **guestcheckout.html** | titolo gigante + finta schermata di checkout con "compra come ospite" evidenziato + dato con fonte | e-commerce, checkout, attriti d'acquisto |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
@@ -70,6 +71,7 @@ come layout "lista" ai fini della rotazione.
 **REGOLA COLLEGAMENTO AL POST (obbligatoria ogni giorno)**: la story rimanda in modo inequivocabile al post di OGGI (le API non permettono sticker link né condivisione automatica). Deve avere sempre: (a) anteprima reale del post grande (almeno metà larghezza, `--img`); (b) badge "NUOVO POST" e lo stesso titolo/gancio del post; (c) CTA esplicita ("Lo trovi ora nel profilo 👉 @stefano_sanvincenti_seo", "Tocca il nome in alto e apri l'ultimo post") con freccia verso l'alto; (d) nessun contenuto diverso dal tema del post. Layout pronto: `story-newpost.html`; anche story-peek/story-question vanno bene se rispettano a-d.
 `story-newpost-countdown.html`: sfondo giallo, bollino conto alla rovescia, titolo, anteprima, CTA.
 `story-newpost-focus.html`: fascia colorata con titolo + anteprima dritta con angoli di messa a fuoco + CTA.
+`story-newpost-bag.html`: sfondo pieno, titolo, anteprima dentro una borsa della spesa + CTA (e-commerce).
 Zona sicura story: niente testo nei primi 250px e negli ultimi 300px.
 
 ## Palette (sostituisci il blocco :root del layout)
