@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- LAYOUT POST: sitelaunch-light — restyling di un sito su fondo chiaro: titolo gigante, screenshot reale in browser inclinato con bollino, tag servizi, pill URL. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{--bg:#F5F1EC;--ink:#111014;--dim:#5C5862;--a1:#E8174F;--line:#E2DCD3}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;position:relative;
+background-image:linear-gradient(var(--line) 2px,transparent 2px),linear-gradient(90deg,var(--line) 2px,transparent 2px);background-size:54px 54px}
+.lab{position:absolute;left:64px;top:66px;font:600 26px 'DejaVu Sans Mono',monospace;letter-spacing:2px;color:var(--a1)}
+h1{position:absolute;left:64px;right:64px;top:112px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:110px;line-height:.96;letter-spacing:-5px}
+h1 span{color:var(--a1)}
+.sub{position:absolute;left:64px;right:64px;top:350px;font-size:36px;line-height:1.3;color:var(--dim);font-weight:500}
+.sub b{color:var(--ink)}
+.win{position:absolute;left:84px;width:912px;top:480px;border-radius:18px;overflow:hidden;background:#111;transform:rotate(-2.2deg);box-shadow:0 40px 80px rgba(17,16,20,.35);border:3px solid #111}
+.bar{height:46px;display:flex;align-items:center;gap:10px;padding:0 18px;background:#1C1B20}
+.bar i{width:14px;height:14px;border-radius:50%;display:block}
+.bar i:nth-child(1){background:#FF5F57}.bar i:nth-child(2){background:#FEBC2E}.bar i:nth-child(3){background:#28C840}
+.url{margin-left:16px;flex:1;background:#0E0E10;border-radius:20px;height:28px;font:21px 'DejaVu Sans Mono',monospace;color:#B8B4BE;display:flex;align-items:center;padding-left:16px}
+.win img{display:block;width:100%}
+.stk{position:absolute;right:58px;top:430px;width:170px;height:170px;border-radius:50%;background:var(--a1);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:34px;line-height:1.05;transform:rotate(10deg);box-shadow:0 16px 40px rgba(232,23,79,.4)}
+.tags{position:absolute;left:64px;right:64px;top:985px;display:flex;flex-wrap:wrap;gap:16px}
+.tags span{background:#fff;border:3px solid var(--ink);border-radius:50px;padding:14px 28px;font-size:32px;font-weight:800}
+.tags span.k{background:var(--ink);color:#fff}
+.foot{position:absolute;left:64px;right:64px;bottom:62px;display:flex;justify-content:space-between;align-items:center}
+.pill{background:var(--a1);color:#fff;border-radius:60px;padding:20px 36px;font-size:40px;font-weight:900;letter-spacing:-1px}
+.h{font:600 22px 'DejaVu Sans Mono',monospace;color:var(--dim)}
+</style></head><body>
+<div class="lab">SITO PERSONALE · RESTYLING</div>
+<h1>Nuovo look.<br><span>Stessa ossessione.</span></h1>
+<div class="sub">Farti trovare <b>su Google</b> e nelle risposte <b>delle AI</b>.</div>
+<div class="win"><div class="bar"><i></i><i></i><i></i><div class="url">sanvincenti.com</div></div><img src="file:///tmp/shots/sanv.png"></div>
+<div class="stk">ONLINE<br>ORA</div>
+<div class="tags"><span class="k">SEO Specialist</span><span class="k">GEO · SEO for AI</span><span>Web design</span><span>E-commerce</span><span>Google Autosuggestion</span></div>
+<div class="foot"><div class="pill">sanvincenti.com ↗</div><div class="h">@stefano_sanvincenti_seo</div></div>
+</body></html>

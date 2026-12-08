@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- LAYOUT POST: sitelaunch — annuncio/vetrina di un sito: titolo gigante, screenshot reale in finestra browser, 3 pilastri con servizi, pill con URL. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{--bg:#0A0B1A;--ink:#fff;--dim:#A7ABC8;--a1:#3FD0E0;--a2:#8E7BFF;--line:#1B1D36}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;position:relative;
+background-image:radial-gradient(circle at 85% 48%,rgba(142,123,255,.30),transparent 45%),radial-gradient(circle at 10% 90%,rgba(63,208,224,.18),transparent 40%),radial-gradient(rgba(255,255,255,.07) 1.5px,transparent 1.5px);background-size:auto,auto,36px 36px}
+.top{position:absolute;left:64px;right:64px;top:62px;display:flex;justify-content:space-between;align-items:center}
+.lab{font:600 26px 'DejaVu Sans Mono',monospace;color:var(--a1);letter-spacing:2px}
+.live{font:700 24px 'DejaVu Sans Mono',monospace;letter-spacing:3px;color:var(--a1);border:2px solid var(--a1);border-radius:40px;padding:10px 22px}
+.live:before{content:"● ";}
+h1{position:absolute;left:64px;right:64px;top:130px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:104px;line-height:.98;letter-spacing:-4px}
+h1 span{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;color:transparent}
+.win{position:absolute;left:64px;width:952px;top:390px;border-radius:18px;overflow:hidden;border:2px solid #2C2F55;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 80px rgba(142,123,255,.25);background:#12142A}
+.bar{height:48px;display:flex;align-items:center;gap:10px;padding:0 20px;background:#15172F}
+.bar i{width:14px;height:14px;border-radius:50%;background:#3A3D63;display:block}
+.url{margin-left:18px;flex:1;background:#0B0C1C;border-radius:20px;height:30px;font:22px 'DejaVu Sans Mono',monospace;color:var(--dim);display:flex;align-items:center;padding-left:18px}
+.url b{color:var(--a1);font-weight:400;margin-right:4px}
+.win img{display:block;width:100%}
+.cols{position:absolute;left:64px;right:64px;top:905px;display:flex;gap:22px}
+.col{flex:1;background:rgba(255,255,255,.04);border:2px solid #24264A;border-radius:22px;padding:24px 24px 22px}
+.col h3{font-size:36px;font-weight:900;letter-spacing:-1px;margin-bottom:12px}
+.col:nth-child(1) h3{color:var(--a1)} .col:nth-child(2) h3{color:#fff} .col:nth-child(3) h3{color:var(--a2)}
+.col p{font-size:27px;line-height:1.35;color:var(--dim)}
+.foot{position:absolute;left:64px;right:64px;bottom:62px;display:flex;justify-content:space-between;align-items:center}
+.pill{background:#fff;color:#0A0B1A;border-radius:60px;padding:20px 34px;font-size:34px;font-weight:900;letter-spacing:-1px;display:flex;align-items:center;gap:16px}
+.pill em{font-style:normal;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px}
+.h{font:600 22px 'DejaVu Sans Mono',monospace;color:var(--dim)}
+</style></head><body>
+<div class="top"><div class="lab">BIEMMECOMMUNICATION SRL · TORINO</div><div class="live">NUOVO SITO</div></div>
+<h1>Sette competenze,<br><span>un'unica regia.</span></h1>
+<div class="win"><div class="bar"><i></i><i></i><i></i><div class="url"><b>https://</b>biemmecommunication.com</div></div><img src="file:///tmp/shots/biemme.png"></div>
+<div class="cols">
+<div class="col"><h3>Proteggere</h3><p>IT management<br>Cybersecurity<br>NIS2</p></div>
+<div class="col"><h3>Costruire</h3><p>Siti e app web<br>E-commerce</p></div>
+<div class="col"><h3>Farsi trovare</h3><p>SEO su Google<br>SEO for AI</p></div>
+</div>
+<div class="foot"><div class="pill"><em>↗</em>biemmecommunication.com</div><div class="h">@stefano_sanvincenti_seo</div></div>
+</body></html>
