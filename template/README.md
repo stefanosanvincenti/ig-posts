@@ -48,6 +48,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **callscreen.html** ★ | finto telefono con chiamata in arrivo "dalla banca" + 3 segnali + 3 passi "cosa fare" | vishing, spoofing, truffe telefoniche |
 | **waittime.html** | titolo gigante + linea del tempo verticale a 3 tappe (ore, settimane, mesi) con la centrale evidenziata + fonte | tempi di attesa, "quanto ci vuole", fasi |
 | **guestcheckout.html** | titolo gigante + finta schermata di checkout con "compra come ospite" evidenziato + dato con fonte | e-commerce, checkout, attriti d'acquisto |
+| **smsfine.html** | titolo gigante + chip con dato + finto SMS con timbro FALSA + 3 mosse + fonte | smishing, false multe, truffe con messaggio d esempio |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
