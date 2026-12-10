@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- LAYOUT: mythrows — titolo gigante + 3 righe "cosa si crede -> cosa conta" (sinistra barrato, destra verdetto) + banner con la regola base + fonte.
+     Adatto a: sfatare miti GEO/SEO/e-commerce con 3 coppie brevissime. Testi corti (max 3 parole per cella). -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#0B1220; --ink:#FFFFFF; --dim:#A9B6CC; --a1:#C6F432; --a2:#FF5A4F; --line:#22314F; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.glow{position:absolute;right:-200px;top:-200px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(198,244,50,.18),transparent 65%)}
+.kicker{position:absolute;top:70px;left:72px;font-family:'DejaVu Sans Mono',monospace;font-weight:bold;font-size:28px;letter-spacing:5px;color:var(--a1)}
+h1{position:absolute;top:128px;left:72px;right:72px;font-weight:900;font-size:104px;line-height:1;letter-spacing:-3px}
+h1 span{color:var(--a1)}
+.rows{position:absolute;top:470px;left:72px;right:72px}
+.hd{display:grid;grid-template-columns:1fr 70px 1fr;font:bold 26px 'DejaVu Sans Mono',monospace;letter-spacing:5px;margin-bottom:18px}
+.hd .l{color:var(--a2)}.hd .r{color:var(--a1)}
+.row{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;margin-bottom:26px}
+.c{height:140px;border-radius:24px;display:flex;align-items:center;padding:0 28px;font-weight:800;font-size:38px;line-height:1.1}
+.c.l{border:4px dashed var(--a2);color:var(--dim);text-decoration:line-through;text-decoration-color:var(--a2);text-decoration-thickness:3px}
+.c.r{background:var(--a1);color:#0B1220}
+.arr{text-align:center;font-size:48px;font-weight:900;color:var(--ink)}
+.base{position:absolute;left:72px;right:72px;top:1045px;border:4px solid var(--a1);border-radius:28px;padding:30px 36px;font-size:40px;font-weight:800;line-height:1.15}
+.base small{display:block;font:bold 24px 'DejaVu Sans Mono',monospace;letter-spacing:4px;color:var(--a1);margin-bottom:10px}
+.foot{position:absolute;left:72px;right:72px;bottom:60px;display:flex;justify-content:space-between;font-family:'DejaVu Sans Mono',monospace;font-size:24px;color:var(--dim)}
+.foot b{color:var(--a1)}
+</style></head><body>
+<div class="glow"></div>
+<div class="kicker">SEO FOR AI · GEO</div>
+<h1>Per le AI di Google <span>non serve llms.txt</span></h1>
+<div class="rows">
+  <div class="hd"><span class="l">SI CREDE</span><span></span><span class="r">CONTA</span></div>
+  <div class="row"><div class="c l">File llms.txt</div><div class="arr">→</div><div class="c r">Non serve</div></div>
+  <div class="row"><div class="c l">Testi a pezzetti</div><div class="arr">→</div><div class="c r">Scrivi per le persone</div></div>
+  <div class="row"><div class="c l">Schema "per AI"</div><div class="arr">→</div><div class="c r">Non esiste</div></div>
+</div>
+<div class="base"><small>LA REGOLA</small>Pagina indicizzata, con snippet.</div>
+<div class="foot"><span>Fonte: Google Search Central, guida AI (agg. 2/12/2026)</span></div>
+</body></html>
