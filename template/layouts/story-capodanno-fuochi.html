@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- LAYOUT STORY: story-capodanno-fuochi — collegata al post degli auguri di buon anno: cielo con fuochi d'artificio, badge NUOVO POST, "Buon 2027" dorato, anteprima del post (--img) leggermente inclinata con cornice luminosa, CTA verso il profilo. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1920">
+<style>
+:root{ --bg:#07060F; --gold:#F5D48A; --dim:#B4B0C8; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:radial-gradient(ellipse 1000px 1200px at 50% 45%,#22164A 0%,#110C26 50%,var(--bg) 100%);color:#fff;font-family:'Inter',sans-serif;position:relative}
+svg.scene{position:absolute;left:0;top:0}
+.badge{position:absolute;left:50%;transform:translateX(-50%);top:262px;background:#fff;color:#5B2EFF;font:bold 40px 'DejaVu Sans Mono',monospace;letter-spacing:6px;padding:16px 40px;border-radius:60px;white-space:nowrap}
+.head{position:absolute;left:80px;right:80px;top:356px;display:flex;align-items:baseline;justify-content:center;gap:26px;white-space:nowrap}
+.head .b{font-family:'TeX Gyre Chorus',cursive;font-size:130px;line-height:1;color:#fff}
+.head .y{font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:180px;letter-spacing:-8px;line-height:1;
+  background:linear-gradient(180deg,#FFF4D6 0%,#F5D48A 40%,#C98E2E 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 8px 30px rgba(245,212,138,.35))}
+.frame{position:absolute;left:230px;top:640px;width:620px;transform:rotate(-3deg);border-radius:20px;padding:10px;background:linear-gradient(135deg,#F5D48A,#A855F7 50%,#39E5FF);box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 120px rgba(168,85,247,.35)}
+.frame img{width:100%;display:block;border-radius:12px}
+.cta{position:absolute;left:80px;right:80px;top:1500px;height:130px;display:flex;align-items:center;justify-content:center;gap:24px;background:#fff;color:#1A1726;border-radius:30px;font-size:38px;font-weight:800;line-height:1.3}
+.cta b{color:#5B2EFF}
+.cta i{font-style:normal;font-size:64px;color:#5B2EFF;line-height:1}
+</style></head><body>
+<svg class="scene" width="1080" height="1920" viewBox="0 0 1080 1920" id="s"></svg>
+<div class="badge">NUOVO POST</div>
+<div class="head"><span class="b">Buon</span><span class="y">2027</span></div>
+<div class="frame"><img src="{{POST_IMG}}"></div>
+<div class="cta"><i>↑</i><span>Tocca il nome in alto e apri l'ultimo post<br><b>@stefano_sanvincenti_seo</b></span></div>
+<script>
+const S=document.getElementById('s'),NS='http://www.w3.org/2000/svg';
+let seed=7;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+function el(n,a,p=S){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const defs=el('defs',{});
+function glow(id,c){const g=el('radialGradient',{id},defs);el('stop',{offset:'0','stop-color':c,'stop-opacity':'.55'},g);el('stop',{offset:'1','stop-color':c,'stop-opacity':'0'},g)}
+for(let i=0;i<170;i++){const s=r();el('circle',{cx:r()*1080,cy:r()*1920,r:(0.6+s*2).toFixed(1),fill:'#fff',opacity:(0.1+s*0.45).toFixed(2)})}
+function burst(x,y,R,c,n,id){
+  glow(id,c);el('circle',{cx:x,cy:y,r:R*1.1,fill:'url(#'+id+')'});
+  for(let i=0;i<n;i++){const a=i*2*Math.PI/n+r()*.08,l=R*(.75+r()*.25),i0=R*.22;
+    el('line',{x1:x+i0*Math.cos(a),y1:y+i0*Math.sin(a),x2:x+l*Math.cos(a),y2:y+l*Math.sin(a),stroke:c,'stroke-width':3,'stroke-linecap':'round',opacity:.85});
+    el('circle',{cx:x+(l+8)*Math.cos(a),cy:y+(l+8)*Math.sin(a),r:4.5,fill:c});}
+  el('circle',{cx:x,cy:y,r:7,fill:'#fff'});
+}
+burst(170,640,150,'#F5D48A',24,'b1');
+burst(930,760,140,'#39E5FF',22,'b2');
+burst(140,1320,120,'#A855F7',20,'b3');
+burst(940,1330,130,'#FF5FA2',20,'b4');
+burst(540,1780,90,'#F5D48A',16,'b5');
+</script>
+</body></html>

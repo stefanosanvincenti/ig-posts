@@ -49,6 +49,8 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **waittime.html** | titolo gigante + linea del tempo verticale a 3 tappe (ore, settimane, mesi) con la centrale evidenziata + fonte | tempi di attesa, "quanto ci vuole", fasi |
 | **guestcheckout.html** | titolo gigante + finta schermata di checkout con "compra come ospite" evidenziato + dato con fonte | e-commerce, checkout, attriti d'acquisto |
 | **smsfine.html** | titolo gigante + chip con dato + finto SMS con timbro FALSA + 3 mosse + fonte | smishing, false multe, truffe con messaggio d esempio |
+| **natale-rete.html** | albero di Natale disegnato come rete di nodi collegati, stella luminosa, neve, "Buon Natale" corsivo dorato, firma | SOLO auguri di Natale |
+| **capodanno-ricerca.html** | fuochi d'artificio, "Buon 2027" gigante dorato, barra di ricerca con suggerimenti-augurio | SOLO auguri di buon anno (cambiare l'anno) |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
@@ -72,6 +74,8 @@ come layout "lista" ai fini della rotazione.
 **REGOLA COLLEGAMENTO AL POST (obbligatoria ogni giorno)**: la story rimanda in modo inequivocabile al post di OGGI (le API non permettono sticker link né condivisione automatica). Deve avere sempre: (a) anteprima reale del post grande (almeno metà larghezza, `--img`); (b) badge "NUOVO POST" e lo stesso titolo/gancio del post; (c) CTA esplicita ("Lo trovi ora nel profilo 👉 @stefano_sanvincenti_seo", "Tocca il nome in alto e apri l'ultimo post") con freccia verso l'alto; (d) nessun contenuto diverso dal tema del post. Layout pronto: `story-newpost.html`; anche story-peek/story-question vanno bene se rispettano a-d.
 `story-newpost-countdown.html`: sfondo giallo, bollino conto alla rovescia, titolo, anteprima, CTA.
 `story-newpost-focus.html`: fascia colorata con titolo + anteprima dritta con angoli di messa a fuoco + CTA.
+`story-natale-regalo.html`: auguri di Natale, anteprima del post incorniciata d'oro con fiocco, badge, CTA.
+`story-capodanno-fuochi.html`: auguri di buon anno, fuochi d'artificio, anteprima inclinata con cornice luminosa, badge, CTA.
 `story-newpost-bag.html`: sfondo pieno, titolo, anteprima dentro una borsa della spesa + CTA (e-commerce).
 Zona sicura story: niente testo nei primi 250px e negli ultimi 300px.
 
@@ -107,6 +111,9 @@ Lavora su una copia del layout (es. /tmp/oggi.html), non modificare l'originale 
 render.py stampa AVVISO se un testo esce dalla pagina: correggi e rirenderizza. Poi controlla
 SEMPRE l'immagine con Read: niente sovrapposizioni, frecce che puntano giuste, testi leggibili.
 
+## Pausa festività 2026
+Dal 20/12/2026 al 02/01/2027 nessuna pubblicazione automatica. Gli auguri del 24/12 e del 31/12 (ore 12, post + story) sono già programmati su Metricool. Si riparte il 03/01/2027.
+
 ## Linea editoriale (da dicembre 2026)
 Un post + una story ogni giorno. Quattro filoni in rotazione equilibrata, circa un quarto ciascuno, mai lo stesso filone due giorni di fila:
 - SEO (fondamentali e tecnica);
@@ -124,6 +131,7 @@ Far capire il valore concreto di questi temi per un'attività. Per SEO, GEO ed e
 - `dic_pianoforte`: pianoforte in 3/4, arpeggi lenti, 66 bpm;
 - `dic_synthsoft`: synth soft anni 80 in Fa minore, arpeggio morbido, 96 bpm;
 - `dic_chill`: chitarra bossa pizzicata, basso, shaker leggero, 90 bpm.
+- `dic_natale` / `dic_capodanno`: SOLO per gli auguri (carillon su "Astro del ciel", pianoforte su "Auld Lang Syne", melodie di pubblico dominio).
 Indicazione: cyber/NIS2 -> dic_ambient o dic_pianoforte (tono serio ma calmo); SEO/GEO -> dic_lofi, dic_synthsoft; e-commerce -> dic_chill, dic_lofi.
 Mood di novembre (storico):
 Ogni story esce come VIDEO con musica a tema a volume basso: prima crea il JPG della story, poi

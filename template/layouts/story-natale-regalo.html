@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- LAYOUT STORY: story-natale-regalo — collegata al post degli auguri di Natale: notte con neve, badge NUOVO POST, "Buon Natale" in corsivo dorato, anteprima del post (--img) incorniciata d'oro come un regalo con fiocco, CTA verso il profilo. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1920">
+<style>
+:root{ --bg:#071318; --gold:#F0CF86; --gold2:#C9973F; --dim:#B7C6C4; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:radial-gradient(ellipse 900px 1100px at 50% 50%,#12383B 0%,#0A2126 50%,var(--bg) 100%);color:#fff;font-family:'Inter',sans-serif;position:relative}
+svg.scene{position:absolute;left:0;top:0}
+.badge{position:absolute;left:50%;transform:translateX(-50%);top:262px;background:linear-gradient(180deg,#FFF1C9,#E2B866);color:#1A1407;font:bold 40px 'DejaVu Sans Mono',monospace;letter-spacing:6px;padding:16px 40px;border-radius:60px;white-space:nowrap}
+.title{position:absolute;left:80px;right:80px;top:350px;text-align:center;font-family:'TeX Gyre Chorus',cursive;font-size:170px;line-height:1.15;white-space:nowrap;
+  background:linear-gradient(180deg,#FFF1C9 0%,#F0CF86 45%,#C9973F 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 6px 26px rgba(240,207,134,.35))}
+.frame{position:absolute;left:220px;top:640px;width:640px;border-radius:22px;padding:12px;background:linear-gradient(135deg,#FFF1C9,#C9973F 55%,#F0CF86);box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 90px rgba(240,207,134,.25)}
+.frame img{width:100%;display:block;border-radius:12px}
+.bow{position:absolute;left:390px;top:548px}
+.cta{position:absolute;left:80px;right:80px;top:1500px;height:130px;display:flex;align-items:center;justify-content:center;gap:24px;background:rgba(255,255,255,.08);border:2px solid rgba(240,207,134,.6);color:#fff;border-radius:30px;font-size:38px;font-weight:800;line-height:1.3}
+.cta b{color:var(--gold)}
+.cta i{font-style:normal;font-size:64px;color:var(--gold);line-height:1}
+</style></head><body>
+<svg class="scene" width="1080" height="1920" viewBox="0 0 1080 1920" id="s"></svg>
+<div class="badge">NUOVO POST</div>
+<div class="title">Buon Natale</div>
+<div class="frame"><img src="{{POST_IMG}}"></div>
+<svg class="bow" width="300" height="170" viewBox="0 0 300 170">
+  <defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1C9"/><stop offset=".55" stop-color="#E2B866"/><stop offset="1" stop-color="#B8862F"/></linearGradient></defs>
+  <path d="M150 92 C 90 20, 20 30, 30 80 C 38 120, 100 118, 150 92 Z" fill="url(#gb)" stroke="#9C6F22" stroke-width="3"/>
+  <path d="M150 92 C 210 20, 280 30, 270 80 C 262 120, 200 118, 150 92 Z" fill="url(#gb)" stroke="#9C6F22" stroke-width="3"/>
+  <path d="M140 100 L 95 165 L 122 160 L 132 140 Z" fill="url(#gb)" stroke="#9C6F22" stroke-width="3"/>
+  <path d="M160 100 L 205 165 L 178 160 L 168 140 Z" fill="url(#gb)" stroke="#9C6F22" stroke-width="3"/>
+  <ellipse cx="150" cy="94" rx="24" ry="20" fill="url(#gb)" stroke="#9C6F22" stroke-width="3"/>
+</svg>
+<div class="cta"><i>↑</i><span>Tocca il nome in alto e apri l'ultimo post<br><b>@stefano_sanvincenti_seo</b></span></div>
+<script>
+const S=document.getElementById('s'),NS='http://www.w3.org/2000/svg';
+let seed=12;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+function el(n,a,p=S){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+for(let i=0;i<220;i++){const s=r();el('circle',{cx:r()*1080,cy:r()*1920,r:(0.8+s*3).toFixed(1),fill:'#fff',opacity:(0.12+s*0.5).toFixed(2)})}
+// piccole stelle dorate attorno alla cornice
+for(const [x,y,k] of [[150,700,1],[930,820,.8],[170,1300,.7],[920,1380,1],[120,1010,.6],[960,1100,.6]]){
+  const pts=[];for(let i=0;i<8;i++){const a=-Math.PI/2+i*Math.PI/4,rr=(i%2?7:26)*k;pts.push((x+rr*Math.cos(a)).toFixed(1)+','+(y+rr*Math.sin(a)).toFixed(1))}
+  el('polygon',{points:pts.join(' '),fill:'#F0CF86',opacity:.9});
+}
+</script>
+</body></html>

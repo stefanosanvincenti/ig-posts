@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- LAYOUT POST: natale-rete — auguri di Natale: albero disegnato come una rete di nodi collegati (filo d'oro, palline come nodi), stella luminosa, neve, scritta "Buon Natale" in corsivo dorato e firma. Usato per il 24/12/2026. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#071318; --ink:#FFFFFF; --dim:#B7C6C4; --gold:#F0CF86; --gold2:#C9973F; --red:#FF5A5F; --mint:#7FE3C4; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:radial-gradient(ellipse 900px 800px at 50% 38%,#0F3236 0%,#0A2126 45%,var(--bg) 100%);color:var(--ink);font-family:'Inter',sans-serif;position:relative}
+svg.scene{position:absolute;left:0;top:0}
+.handle{position:absolute;top:64px;left:80px;right:80px;text-align:center;font:600 28px 'DejaVu Sans Mono',monospace;letter-spacing:6px;color:var(--gold);opacity:.85}
+.title{position:absolute;left:60px;right:60px;top:845px;text-align:center;font-family:'TeX Gyre Chorus',cursive;font-size:200px;line-height:1.15;white-space:nowrap;color:var(--gold);
+  background:linear-gradient(180deg,#FFF1C9 0%,#F0CF86 45%,#C9973F 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 6px 30px rgba(240,207,134,.35))}
+.sub{position:absolute;left:90px;right:90px;top:1112px;text-align:center;font-size:40px;font-weight:600;line-height:1.3;color:#fff}
+.sub em{font-style:normal;color:var(--gold)}
+.sign{position:absolute;left:80px;right:80px;bottom:64px;text-align:center;font-size:30px;color:var(--dim);letter-spacing:.5px}
+.sign b{color:#fff;font-weight:700}
+</style></head><body>
+<svg class="scene" width="1080" height="1350" viewBox="0 0 1080 1350" id="s"></svg>
+<div class="handle">@STEFANO_SANVINCENTI_SEO</div>
+<div class="title">Buon Natale</div>
+<div class="sub">Connessi a ciò che conta davvero:<br><em>le persone.</em></div>
+<div class="sign">Grazie per questo 2026 insieme · <b>Stefano Sanvincenti</b></div>
+<script>
+const S=document.getElementById('s'),NS='http://www.w3.org/2000/svg';
+let seed=24;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+function el(n,a,p=S){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const defs=el('defs',{});
+const g1=el('radialGradient',{id:'glow'},defs);el('stop',{offset:'0','stop-color':'#FFE9A8','stop-opacity':'.9'},g1);el('stop',{offset:'1','stop-color':'#FFE9A8','stop-opacity':'0'},g1);
+const g2=el('radialGradient',{id:'halo'},defs);el('stop',{offset:'0','stop-color':'#2E6B63','stop-opacity':'.55'},g2);el('stop',{offset:'1','stop-color':'#2E6B63','stop-opacity':'0'},g2);
+// neve
+for(let i=0;i<150;i++){const x=r()*1080,y=r()*1350,s=r();el('circle',{cx:x,cy:y,r:(0.8+s*2.6).toFixed(1),fill:'#fff',opacity:(0.12+s*0.5).toFixed(2)})}
+// alone dietro l'albero
+el('ellipse',{cx:540,cy:520,rx:380,ry:400,fill:'url(#halo)'});
+// nodi dell'albero: righe triangolari
+const ty=210,base=790,cx=540,rows=9,nodes=[];
+for(let i=0;i<rows;i++){
+  const y=ty+70+(base-ty-70)*(i/(rows-1));
+  const half=40+ (330-40)*(i/(rows-1));
+  const n=i+2;
+  const row=[];
+  for(let j=0;j<n;j++){
+    const x=cx-half+(2*half)*(j/(n-1))+(r()-.5)*22;
+    row.push({x,y:y+(r()-.5)*16});
+  }
+  nodes.push(row);
+}
+const lines=el('g',{stroke:'#F0CF86','stroke-width':'1.6',opacity:'.55'});
+for(let i=0;i<rows;i++){const row=nodes[i];
+  for(let j=0;j<row.length-1;j++)el('line',{x1:row[j].x,y1:row[j].y,x2:row[j+1].x,y2:row[j+1].y},lines);
+  if(i<rows-1){const nx=nodes[i+1];for(let j=0;j<row.length;j++){
+    el('line',{x1:row[j].x,y1:row[j].y,x2:nx[j].x,y2:nx[j].y},lines);
+    el('line',{x1:row[j].x,y1:row[j].y,x2:nx[j+1].x,y2:nx[j+1].y},lines);}}
+}
+// collegamento alla stella
+for(const p of nodes[0])el('line',{x1:cx,y1:ty,x2:p.x,y2:p.y,stroke:'#F0CF86','stroke-width':'1.6',opacity:'.55'});
+// tronco
+el('rect',{x:cx-26,y:base+26,width:52,height:58,rx:8,fill:'#7A5530'});
+el('line',{x1:cx,y1:base+10,x2:cx,y2:base+30,stroke:'#F0CF86','stroke-width':'1.6',opacity:'.55'});
+// nodi = palline
+const cols=['#F0CF86','#FF5A5F','#FFFFFF','#7FE3C4','#F0CF86'];
+nodes.flat().forEach((p,k)=>{
+  const c=cols[Math.floor(r()*cols.length)],big=r()>.62,rad=big?13:7.5;
+  el('circle',{cx:p.x,cy:p.y,r:rad*3.2,fill:'url(#glow)',opacity:c==='#FFFFFF'?'.35':'.28'});
+  el('circle',{cx:p.x,cy:p.y,r:rad,fill:c});
+  if(big)el('circle',{cx:p.x-rad*.35,cy:p.y-rad*.35,r:rad*.3,fill:'#fff',opacity:'.7'});
+});
+// stella
+el('circle',{cx:cx,cy:ty,r:110,fill:'url(#glow)',opacity:'.9'});
+const star=[];for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?20:50;star.push((cx+rr*Math.cos(a)).toFixed(1)+','+(ty+rr*Math.sin(a)).toFixed(1))}
+el('polygon',{points:star.join(' '),fill:'#FFE9A8',stroke:'#C9973F','stroke-width':'2'});
+// raggi della stella
+for(let i=0;i<4;i++){const a=i*Math.PI/4;el('line',{x1:cx-90*Math.cos(a),y1:ty-90*Math.sin(a),x2:cx+90*Math.cos(a),y2:ty+90*Math.sin(a),stroke:'#FFE9A8','stroke-width':i%2?1:2,opacity:'.5'})}
+</script>
+</body></html>

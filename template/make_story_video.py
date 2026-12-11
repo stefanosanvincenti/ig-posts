@@ -8,6 +8,7 @@ MOOD:
   tech      -> siti web/e-commerce/tecnico: synth caldo, pulsazione regolare, campanelli leggeri
   energia   -> risultati, marketing, ADV: ritmo pop carico ma a volume basso, 112 bpm
   dic_lofi / dic_ambient / dic_pianoforte / dic_synthsoft / dic_chill -> MOOD DI DICEMBRE (da usare al posto di quelli di novembre; vedi README)
+  dic_natale / dic_capodanno -> SOLO per gli auguri: carillon su "Astro del ciel" / pianoforte su "Auld Lang Syne" (melodie di pubblico dominio)
   racconto  -> notizie e spiegazioni (es. disservizi): piano elettrico morbido, basso caldo, shaker leggero
 """
 import subprocess
@@ -214,9 +215,73 @@ def mood_dic_chill():
     return o
 
 
+# ---- MOOD DELLE FESTE (melodie tradizionali di pubblico dominio, timbri morbidi) ----
+def _bell(f, b, dur=2.4, amp=0.05):
+    """campanella da carillon: parziali inarmoniche con decadimento rapido"""
+    e = burst(b, dur, 0.7, 0.003)
+    e2 = burst(b, dur, 0.18, 0.002)
+    return amp * (np.sin(2 * np.pi * f * (t - b)) * e + 0.35 * np.sin(2 * np.pi * f * 2.0 * (t - b)) * e2
+                  + 0.12 * np.sin(2 * np.pi * f * 3.01 * (t - b)) * e2)
+
+
+def _N(name):
+    names = {"C": -9, "D": -7, "E": -5, "F": -4, "G": -2, "A": 0, "B": 2}
+    n, o = name[0], int(name[-1])
+    return 440.0 * 2 ** ((names[n] + 12 * (o - 4)) / 12)
+
+
+def mood_dic_natale():
+    """Natale: "Astro del ciel" (Silent Night, F. Gruber 1818, pubblico dominio) suonata da un carillon,
+    in 3/4, con pad caldo e bassi morbidi. Calma, festiva, volume basso."""
+    o = np.zeros_like(t)
+    beat = 0.5
+    start = 0.4
+    mel = [("G4", 1.5), ("A4", .5), ("G4", 1), ("E4", 3), ("G4", 1.5), ("A4", .5), ("G4", 1), ("E4", 3),
+           ("D5", 2), ("D5", 1), ("B4", 3), ("C5", 2), ("C5", 1), ("G4", 3)]
+    b = start
+    for n, d in mel:
+        o += _bell(_N(n) * 2, b, 2.6, 0.06)
+        b += d * beat
+    harm = [(130.81, 196.0, 261.63, 329.63)] * 4 + [(98.0, 146.83, 196.0, 246.94)] * 2 + [(130.81, 196.0, 261.63, 329.63)] * 2
+    for m, ch in enumerate(harm):
+        mb = start + m * 3 * beat
+        w = np.clip((t - mb) / 0.4, 0, 1) * np.clip((mb + 3 * beat + 0.4 - t) / 0.4, 0, 1)
+        o += 0.035 * pad(ch, 0.002) * w
+        o += 0.10 * np.sin(2 * np.pi * ch[0] / 2 * (t - mb)) * burst(mb, 3 * beat, 0.8, 0.02)
+    return o
+
+
+def mood_dic_capodanno():
+    """Capodanno: "Auld Lang Syne" (melodia tradizionale scozzese, pubblico dominio) al pianoforte morbido
+    con scintille di campanelle in alto e pad caldo, 4/4 lento. Festosa ma tranquilla."""
+    o = np.zeros_like(t)
+    beat = 0.4
+    start = 0.3
+    mel = [("G4", 1), ("C5", 1.5), ("C5", .5), ("C5", 1), ("E5", 1), ("D5", 1.5), ("C5", .5), ("D5", 1), ("E5", 1),
+           ("C5", 1.5), ("C5", .5), ("E5", 1), ("G5", 1), ("A5", 3), ("A5", 1), ("G5", 1.5), ("E5", .5), ("E5", 1), ("C5", 1),
+           ("D5", 1.5), ("C5", .5), ("D5", 1), ("E5", 1), ("C5", 1.5), ("A4", .5), ("A4", 1), ("G4", 1), ("C5", 3)]
+    b = start
+    for n, d in mel:
+        o += _pluck(_N(n), b, max(d * beat * 1.8, 0.6), 0.55, 0.07, 5)
+        b += d * beat
+    prog = [(130.81, 196.0, 261.63), (98.0, 146.83, 196.0), (130.81, 196.0, 261.63), (174.61, 220.0, 261.63),
+            (130.81, 196.0, 261.63), (98.0, 146.83, 196.0), (110.0, 164.81, 220.0), (130.81, 196.0, 261.63)]
+    for m, ch in enumerate(prog):
+        mb = start + beat + m * 4 * beat
+        w = np.clip((t - mb) / 0.4, 0, 1) * np.clip((mb + 4 * beat + 0.4 - t) / 0.4, 0, 1)
+        o += 0.03 * pad(ch, 0.003) * w
+        o += 0.10 * np.sin(2 * np.pi * ch[0] / 2 * (t - mb)) * burst(mb, 4 * beat, 1.0, 0.02)
+    rng = np.random.default_rng(27)
+    for k in range(14):
+        sb = 0.8 + k * 0.8 + rng.random() * 0.3
+        o += _bell(_N(["C7", "E7", "G6", "D7"][k % 4]), sb, 1.2, 0.012)
+    return o
+
+
 MOODS = {"tensione": mood_tensione, "positivo": mood_positivo, "tech": mood_tech, "racconto": mood_racconto, "energia": mood_energia,
          "dic_lofi": mood_dic_lofi, "dic_ambient": mood_dic_ambient, "dic_pianoforte": mood_dic_pianoforte,
-         "dic_synthsoft": mood_dic_synthsoft, "dic_chill": mood_dic_chill}
+         "dic_synthsoft": mood_dic_synthsoft, "dic_chill": mood_dic_chill,
+         "dic_natale": mood_dic_natale, "dic_capodanno": mood_dic_capodanno}
 
 
 def main() -> None:
