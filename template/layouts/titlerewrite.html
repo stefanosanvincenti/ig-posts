@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- LAYOUT: titlerewrite — "hai scritto X, Google mostra Y": due schede collegate da freccia + 3 casi in cui succede.
+     Adatto a: title link, snippet, cose che Google riscrive/decide al posto tuo. Nessun nome reale. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#0C0818; --ink:#FFFFFF; --dim:#B9B3CC; --a1:#A855F7; --a2:#39E5FF; --line:#241C3A; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+body:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 90% 5%,rgba(168,85,247,.28),transparent 45%),radial-gradient(circle at 0% 80%,rgba(57,229,255,.12),transparent 45%)}
+.kicker{position:absolute;top:66px;left:72px;font:bold 28px 'DejaVu Sans Mono',monospace;letter-spacing:5px;color:var(--a2)}
+h1{position:absolute;top:120px;left:72px;right:72px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:92px;line-height:1;letter-spacing:-3.5px}
+h1 em{font-style:normal;color:var(--a2)}
+.card{position:absolute;left:72px;right:72px;border-radius:26px;padding:26px 36px 30px}
+.card .l{font:bold 26px 'DejaVu Sans Mono',monospace;letter-spacing:3px;margin-bottom:10px}
+.card .t{font-size:46px;font-weight:800;letter-spacing:-1px;line-height:1.1}
+.a{top:430px;background:#1B1432;border:3px solid #3A2D63}
+.a .l{color:var(--dim)}
+.b{top:705px;background:#fff;color:#1a1a2e;border:6px solid var(--a2)}
+.b .l{color:#7a2cd6}
+.b .t{color:#1a4fd6}
+.arrow{position:absolute;top:595px;left:72px;right:72px;text-align:center;font-size:84px;font-weight:900;color:var(--a1);line-height:1}
+.arrow small{font:bold 28px 'DejaVu Sans Mono',monospace;color:var(--dim);letter-spacing:2px;margin-left:16px;vertical-align:middle}
+.when{position:absolute;left:72px;right:72px;top:960px}
+.when h2{font-size:38px;font-weight:800;color:var(--a2);margin-bottom:18px}
+.row{font-size:44px;font-weight:800;line-height:1.28}
+.row b{color:var(--a1);margin-right:14px}
+.foot{position:absolute;left:72px;right:72px;bottom:46px;display:flex;justify-content:space-between;font:24px 'DejaVu Sans Mono',monospace;color:var(--dim)}
+.foot b{color:var(--a2)}
+</style></head><body>
+<div class="kicker">SEO · FONDAMENTALI</div>
+<h1>Google può<br><em>riscrivere</em><br>il tuo titolo</h1>
+<div class="card a"><div class="l">TU HAI SCRITTO</div><div class="t">Home</div></div>
+<div class="arrow">↓<small>a volte decide Google</small></div>
+<div class="card b"><div class="l">NEI RISULTATI SI VEDE</div><div class="t">Altro testo preso dalla pagina</div></div>
+<div class="when"><h2>Succede se il titolo è:</h2>
+<div class="row"><b>1</b>vuoto o mancante</div>
+<div class="row"><b>2</b>uguale su ogni pagina</div>
+<div class="row"><b>3</b>poco descrittivo</div></div>
+<div class="foot"><span>Fonte: Google Search Central</span><b>@stefano_sanvincenti_seo</b></div>
+</body></html>
