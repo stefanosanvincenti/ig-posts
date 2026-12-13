@@ -51,6 +51,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **smsfine.html** | titolo gigante + chip con dato + finto SMS con timbro FALSA + 3 mosse + fonte | smishing, false multe, truffe con messaggio d esempio |
 | **natale-rete.html** | albero di Natale disegnato come rete di nodi collegati, stella luminosa, neve, "Buon Natale" corsivo dorato, firma | SOLO auguri di Natale |
 | **capodanno-ricerca.html** | fuochi d'artificio, "Buon 2027" gigante dorato, barra di ricerca con suggerimenti-augurio | SOLO auguri di buon anno (cambiare l'anno) |
+| **pricedata.html** | titolo gigante + scheda prodotto con prezzo → 3 righe di dati strutturati Product evidenziate + fonte | e-commerce, dati strutturati, prezzo/disponibilità |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
