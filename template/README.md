@@ -52,6 +52,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **natale-rete.html** | albero di Natale disegnato come rete di nodi collegati, stella luminosa, neve, "Buon Natale" corsivo dorato, firma | SOLO auguri di Natale |
 | **capodanno-ricerca.html** | fuochi d'artificio, "Buon 2027" gigante dorato, barra di ricerca con suggerimenti-augurio | SOLO auguri di buon anno (cambiare l'anno) |
 | **pricedata.html** | titolo gigante + scheda prodotto con prezzo → 3 righe di dati strutturati Product evidenziate + fonte | e-commerce, dati strutturati, prezzo/disponibilità |
+| **vincita.html** | titolo gigante + finta notifica "Hai vinto" con timbro FALSA + numero con fonte + 3 mosse | false vincite, concorsi, smishing/phishing stagionali |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
