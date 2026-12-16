@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- LAYOUT: urlleggibile — due indirizzi a confronto in colonna (codici illeggibili vs parole con trattini) + 3 regole grandi. Adatto a: URL, struttura dei link, slug, confronti semplici prima/dopo. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#062C30; --ink:#FFFFFF; --dim:#A3C9C7; --a1:#FF8A5B; --a2:#7CF2E2; --line:#0F4549; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.kicker{position:absolute;top:70px;left:72px;font:bold 30px 'DejaVu Sans Mono',monospace;letter-spacing:5px;color:var(--a2)}
+h1{position:absolute;top:128px;left:72px;right:72px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:108px;line-height:1;letter-spacing:-4px}
+h1 em{font-style:normal;color:var(--a2)}
+.card{position:absolute;left:72px;width:936px;border-radius:28px;padding:28px 36px}
+.bad{top:430px;height:220px;border:4px dashed var(--a1);background:rgba(255,138,91,.08)}
+.good{top:690px;height:220px;background:var(--a2);color:#062C30;box-shadow:12px 12px 0 #0F4549}
+.tag{font:bold 30px 'DejaVu Sans Mono',monospace;letter-spacing:4px}
+.bad .tag{color:var(--a1)}
+.url{margin-top:22px;font:bold 40px 'DejaVu Sans Mono',monospace;letter-spacing:-1px;line-height:1.2;word-break:break-all}
+.bad .url{color:#fff}
+.bad .url b{color:var(--a1)}
+.rules{position:absolute;left:72px;right:72px;top:960px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.r{border:3px solid var(--line);border-radius:24px;padding:24px 20px;background:#0A3A3F;height:230px}
+.r span{display:block;font:900 64px/1 'Inter',sans-serif;color:var(--a2)}
+.r b{display:block;margin-top:14px;font-size:34px;line-height:1.15;font-weight:800}
+.foot{position:absolute;left:72px;right:72px;bottom:46px;display:flex;justify-content:space-between;font:24px 'DejaVu Sans Mono',monospace;color:var(--dim)}
+.foot b{color:var(--a2)}
+</style></head><body>
+<div class="kicker">SEO · FONDAMENTALI</div>
+<h1>Il tuo link<br>si <em>capisce?</em></h1>
+<div class="card bad"><div class="tag">✗ DA EVITARE</div><div class="url">esempio.it/p<b>?id=84731&amp;sid=a9f3</b></div></div>
+<div class="card good"><div class="tag">✓ MEGLIO</div><div class="url">esempio.it/scarpe-running-donna</div></div>
+<div class="rules">
+<div class="r"><span>1</span><b>Parole, non codici</b></div>
+<div class="r"><span>2</span><b>Trattini, non _</b></div>
+<div class="r"><span>3</span><b>Pochi parametri</b></div>
+</div>
+<div class="foot"><span>Fonte: guida Google URL</span><b>@stefano_sanvincenti_seo</b></div>
+</body></html>
