@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- LAYOUT: trustpay — titolo gigante + finto riquadro di pagamento con lucchetto e 3 segnali di fiducia + dato con fonte. E-commerce: fiducia al checkout, pagamenti, dati azienda. -->
+<html><head><meta charset="utf-8"><meta name="size" content="1080x1350">
+<style>
+:root{ --bg:#FFD23F; --ink:#121212; --dim:#3D3A2E; --a1:#121212; --a2:#6B2BFF; --line:rgba(0,0,0,.15); }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Inter','DejaVu Sans',sans-serif;position:relative}
+.kicker{position:absolute;top:62px;left:72px;font:bold 30px 'DejaVu Sans Mono',monospace;letter-spacing:5px;color:var(--a2)}
+h1{position:absolute;top:116px;left:68px;right:60px;font-family:'Inter Display','Inter',sans-serif;font-weight:900;font-size:120px;line-height:.98;letter-spacing:-5px}
+h1 span{color:var(--a2);display:block}
+.sub{position:absolute;top:388px;left:72px;font-size:40px;font-weight:700;color:var(--dim)}
+.card{position:absolute;left:72px;right:72px;top:470px;height:560px;background:#fff;border-radius:36px;box-shadow:0 30px 60px rgba(0,0,0,.22);border:4px solid var(--ink)}
+.tag{position:absolute;left:44px;top:32px;font:bold 26px 'DejaVu Sans Mono',monospace;letter-spacing:3px;color:#6B6659}
+.lock{position:absolute;right:40px;top:16px}
+.row{position:absolute;left:40px;right:40px;height:124px;border-radius:24px;background:#F6F2E4}
+.row svg{position:absolute;left:24px;top:28px}
+.row b{position:absolute;left:120px;top:0;bottom:0;right:20px;display:flex;align-items:center;font-size:42px;font-weight:900;letter-spacing:-1px;line-height:1.05}
+.r1{top:92px}.r2{top:240px}.r3{top:388px}
+.stat{position:absolute;left:72px;right:72px;top:1080px;height:150px}
+.stat .n{position:absolute;left:0;top:0;font:900 130px/1.1 'Inter Display','Inter',sans-serif;color:var(--a2);letter-spacing:-5px}
+.stat p{position:absolute;left:300px;top:16px;right:0;font-size:36px;font-weight:800;line-height:1.25}
+.foot{position:absolute;left:72px;right:72px;bottom:46px;display:flex;justify-content:space-between;font:22px 'DejaVu Sans Mono',monospace;color:var(--dim)}
+.foot b{color:var(--ink)}
+</style></head><body>
+<div class="kicker">E-COMMERCE · FIDUCIA</div>
+<h1>Mi fido a<span>pagare qui?</span></h1>
+<div class="sub">Il cliente se lo chiede davanti alla carta.</div>
+<div class="card">
+ <div class="tag">PAGAMENTO (ESEMPIO)</div>
+ <svg class="lock" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#121212" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="28" width="40" height="28" rx="6" fill="#FFD23F"/><path d="M20 28v-8a12 12 0 0 1 24 0v8"/></svg>
+ <div class="row r1"><svg width="68" height="68" viewBox="0 0 68 68" fill="none" stroke="#0E8A5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><circle cx="34" cy="34" r="29"/><path d="M20 35l10 10 19-21"/></svg><b>Carta, PayPal, bonifico</b></div>
+ <div class="row r2"><svg width="68" height="68" viewBox="0 0 68 68" fill="none" stroke="#0E8A5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><circle cx="34" cy="34" r="29"/><path d="M20 35l10 10 19-21"/></svg><b>Azienda, P.IVA, contatti</b></div>
+ <div class="row r3"><svg width="68" height="68" viewBox="0 0 68 68" fill="none" stroke="#0E8A5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><circle cx="34" cy="34" r="29"/><path d="M20 35l10 10 19-21"/></svg><b>Resi chiari a un clic</b></div>
+</div>
+<div class="stat"><div class="n">19%</div><p>ha lasciato il checkout<br>non fidandosi del sito<br>con la carta*</p></div>
+<div class="foot"><span>*Baymard, ott 2026, utenti USA</span><b>@stefano_sanvincenti_seo</b></div>
+</body></html>

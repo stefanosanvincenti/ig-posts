@@ -53,6 +53,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **capodanno-ricerca.html** | fuochi d'artificio, "Buon 2027" gigante dorato, barra di ricerca con suggerimenti-augurio | SOLO auguri di buon anno (cambiare l'anno) |
 | **pricedata.html** | titolo gigante + scheda prodotto con prezzo → 3 righe di dati strutturati Product evidenziate + fonte | e-commerce, dati strutturati, prezzo/disponibilità |
 | **vincita.html** | titolo gigante + finta notifica "Hai vinto" con timbro FALSA + numero con fonte + 3 mosse | false vincite, concorsi, smishing/phishing stagionali |
+| **trustpay.html** | titolo gigante + finto riquadro di pagamento con lucchetto e 3 segnali di fiducia + dato con fonte | e-commerce, fiducia al checkout, pagamenti |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
@@ -79,6 +80,7 @@ come layout "lista" ai fini della rotazione.
 `story-natale-regalo.html`: auguri di Natale, anteprima del post incorniciata d'oro con fiocco, badge, CTA.
 `story-capodanno-fuochi.html`: auguri di buon anno, fuochi d'artificio, anteprima inclinata con cornice luminosa, badge, CTA.
 `story-newpost-bag.html`: sfondo pieno, titolo, anteprima dentro una borsa della spesa + CTA (e-commerce).
+`story-newpost-lock.html`: sfondo viola, titolo, anteprima dentro un grande lucchetto giallo, badge, CTA (fiducia/pagamenti/sicurezza).
 Zona sicura story: niente testo nei primi 250px e negli ultimi 300px.
 
 ## Palette (sostituisci il blocco :root del layout)
