@@ -55,6 +55,7 @@ chiaro e una riga di commento in testa che spiega a cosa serve.
 | **vincita.html** | titolo gigante + finta notifica "Hai vinto" con timbro FALSA + numero con fonte + 3 mosse | false vincite, concorsi, smishing/phishing stagionali |
 | **trustpay.html** | titolo gigante + finto riquadro di pagamento con lucchetto e 3 segnali di fiducia + dato con fonte | e-commerce, fiducia al checkout, pagamenti |
 | **fakesummons.html** | titolo gigante + chip con la minaccia + finto documento ufficiale con timbro FALSA + 3 mosse "non..." + fonte | finte comunicazioni di autorità (convocazioni, notifiche), documento di esempio inventato |
+| **switches3.html** | titolo gigante + 3 interruttori a confronto (Google-Extended / nosnippet / noindex) + fonte | GEO, controlli AI di Google, confronto di impostazioni |
 | **riskmap.html** ★ | heat map del rischio 5x5 con pin | analisi del rischio NIS2, priorità |
 
 ★ = layout "WOW" tecnici. Fino a fine ottobre 2026 hanno la precedenza: almeno 3 post su 5 devono usarne uno.
